@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body id="corpo" class="tema-padrao">
+    <div class="seletor">
+    <label for="selectTema">Escolha o Tema:</label>
+    <select id="selectTema">
+        <option value="padrao">Padrão</option>
+        <option value="preto">Preto</option>
+        <option value="colorido">Colorido</option>
+    </select>
+</div>
+<div class="formulario">
+        <h2>Adicionar novo filme</h2>
+        <input type="text" id="campoTitulo" placeholder="Digite o titulo do filme">
+        <input type="text" id="campoDiretor" placeholder="Digite o diretor do filme">
+        <input type="number" id="campoAno" placeholder="Digite o ano do filme" min="1900" max="2025">
+        <button id="botaoAdicionar">Adicionar filme a tabela</button>
+    </div>
+
+    <div class="container_tabela">
+        <h2>Lista de filmes cadastrados => </h2>
+       <table id="tabela_filmes">
+    <tr>
+        <th>Titulo</th>
+        <th>Diretor</th>
+        <th>Ano</th>
+        <th>Status</th>     <th>Ações</th>      </tr>
+</table>
+    </div>
+</body>
+</html>
